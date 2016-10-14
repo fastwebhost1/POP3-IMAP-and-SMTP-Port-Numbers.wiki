@@ -1,4 +1,4 @@
-
+[Email **Ports – POP3, IMAP and SMTP Port Numbers**](http://www.fastwebhost.in/blog/email-pop3-imap-and-smtp-port-numbers/)
 In this tutorial, you’ll learn most commonly used Email protocols and port numbers such as POP3, IMAP and SMTP on the Internet for email services.
 
 
